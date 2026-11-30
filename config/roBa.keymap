@@ -177,10 +177,10 @@
 
         default_layer {
             bindings = <
-&lt 5 Q           &kp W         &kp E         &kp R                 &kp T                                                                     &kp Y                   &kp U            &lt 4 I              &kp O          &kp P
-&mt LCTRL A       &kp S         &kp D         &kp F                 &kp G                   &kp LC(T)                   &kp MINUS             &kp H                   &kp J            &kp K                &kp L          &kp BACKSPACE
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V                 &kp B                   &mkp MB1                    &trans                &kp N                   &mt RIGHT_GUI M  &mt RIGHT_ALT COMMA  &mt RCTRL DOT  &mt RIGHT_SHIFT SLASH
-&kp LCTRL         &kp LEFT_ALT  &kp LEFT_WIN  &mt LEFT_SHIFT LANG2  &lt_to_layer_0 1 LANG1  &lt_to_layer_0 2 SPACE      &lt_to_layer_0 2 ESC  &lt_to_layer_0 1 ENTER                                                       &mkp MB1
+&lt 5 Q           &kp W         &kp E         &kp R                 &kp T                                                                     &kp Y                   &kp U            &lt 4 I   &kp O     &kp P
+&mt LCTRL A       &kp S         &kp D         &kp F                 &kp G                   &kp LC(T)                   &kp MINUS             &kp H                   &kp J            &kp K     &kp L     &kp BACKSPACE
+&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V                 &kp B                   &mkp MB1                    &trans                &kp N                   &mt RIGHT_GUI M  &mkp MB1  &mkp MB2  &mt RIGHT_SHIFT SLASH
+&kp LCTRL         &kp LEFT_ALT  &kp LEFT_WIN  &mt LEFT_SHIFT LANG2  &lt_to_layer_0 1 LANG1  &lt_to_layer_0 2 SPACE      &lt_to_layer_0 2 ESC  &lt_to_layer_0 1 ENTER                                       &mkp MB1
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -188,19 +188,19 @@
 
         SYMBOLS {
             bindings = <
-&ascii EXCLAMATION  &ascii AT         &ascii HASH  &ascii DOLLAR        &ascii PERCENT                                    &ascii CARET     &ascii AMPERSAND  &ascii ASTRK      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
-&ascii TILDE        &ascii PIPE       &trans       &ascii LEFT_BRACE    &ascii RIGHT_BRACE    &trans        &ascii UNDER  &ascii PLUS      &ascii COLON      &trans            &ascii SINGLE_QUOTE   &ascii DOUBLE_QUOTES
-&ascii GRAVE        &ascii BACKSLASH  &trans       &ascii LEFT_BRACKET  &ascii RIGHT_BRACKET  &mkp MB2      &trans        &ascii KP_EQUAL  &ascii SEMICOLON  &ascii LESS_THAN  &ascii GT             &ascii QUESTION
-&trans              &trans            &trans       &trans               &trans                &trans        &trans        &trans                                                                     &kp EXPOSE
+&ascii EXCLAMATION  &ascii AT         &ascii HASH  &ascii DOLLAR        &ascii PERCENT                                    &ascii CARET     &ascii AMPERSAND  &ascii ASTRK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
+&ascii TILDE        &ascii PIPE       &trans       &ascii LEFT_BRACE    &ascii RIGHT_BRACE    &trans        &ascii UNDER  &ascii PLUS      &ascii COLON      &trans        &ascii SINGLE_QUOTE   &ascii DOUBLE_QUOTES
+&ascii GRAVE        &ascii BACKSLASH  &trans       &ascii LEFT_BRACKET  &ascii RIGHT_BRACKET  &mkp MB2      &trans        &ascii KP_EQUAL  &ascii SEMICOLON  &kp COMMA     &kp PERIOD            &ascii QUESTION
+&trans              &trans            &trans       &trans               &trans                &trans        &trans        &trans                                                                 &kp EXPOSE
             >;
         };
 
         NUM {
             bindings = <
-&kp KP_NUMBER_1       &kp KP_NUMBER_2       &kp KP_NUMBER_3  &kp KP_NUMBER_4    &kp KP_NUMBER_5                      &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_NUMBER_0
-&trans                &trans                &trans           &kp LC(LG(SPACE))  &trans           &trans      &trans  &kp LEFT         &kp DOWN         &kp UP           &kp RIGHT        &trans
-&trans                &trans                &trans           &kp LG(LS(V))      &trans           &trans      &trans  &trans           &trans           &trans           &trans           &trans
-&kp LS(LG(NUMBER_4))  &kp LS(LG(NUMBER_5))  &trans           &trans             &trans           &trans      &trans  &trans                                                              &trans
+&kp KP_NUMBER_1       &kp KP_NUMBER_2       &kp KP_NUMBER_3  &kp KP_NUMBER_4    &kp KP_NUMBER_5                      &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8   &kp KP_NUMBER_9  &kp KP_NUMBER_0
+&trans                &trans                &trans           &kp LC(LG(SPACE))  &trans           &trans      &trans  &kp LEFT         &kp DOWN         &kp UP            &kp RIGHT        &trans
+&trans                &trans                &trans           &kp LG(LS(V))      &trans           &trans      &trans  &trans           &kp LESS_THAN    &kp GREATER_THAN  &trans           &trans
+&kp LS(LG(NUMBER_4))  &kp LS(LG(NUMBER_5))  &trans           &trans             &trans           &trans      &trans  &trans                                                               &trans
             >;
         };
 
