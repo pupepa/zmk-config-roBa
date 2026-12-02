@@ -177,10 +177,10 @@
 
         default_layer {
             bindings = <
-&lt 5 Q           &kp W         &kp E         &kp R                 &kp T                                                                     &kp Y                   &kp U            &lt 4 I    &kp O       &kp P
-&mt LCTRL A       &kp S         &kp D         &kp F                 &kp G                   &kp LC(T)                   &kp MINUS             &kp H                   &kp J            &kp K      &kp L       &kp BACKSPACE
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V                 &kp B                   &mkp MB1                    &trans                &kp N                   &mt RIGHT_GUI M  &kp COMMA  &kp PERIOD  &mt RIGHT_SHIFT SLASH
-&kp LCTRL         &kp LEFT_ALT  &kp LEFT_WIN  &mt LEFT_SHIFT LANG2  &lt_to_layer_0 1 LANG1  &lt_to_layer_0 2 SPACE      &lt_to_layer_0 2 ESC  &lt_to_layer_0 1 ENTER                                          &mkp MB1
+&lt 5 Q           &kp W         &kp E         &kp R                 &kp T                                                                     &kp Y                   &kp U            &lt 4 I              &kp O             &kp P
+&mt LCTRL A       &kp S         &kp D         &kp F                 &kp G                   &kp LC(T)                   &kp MINUS             &kp H                   &kp J            &kp K                &kp L             &kp BACKSPACE
+&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V                 &kp B                   &mkp MB1                    &trans                &kp N                   &mt RIGHT_GUI M  &mt RIGHT_ALT COMMA  &mt RCTRL PERIOD  &mt RIGHT_SHIFT SLASH
+&kp LCTRL         &kp LEFT_ALT  &kp LEFT_WIN  &mt LEFT_SHIFT LANG2  &lt_to_layer_0 3 LANG1  &lt_to_layer_0 1 SPACE      &lt_to_layer_0 1 ESC  &lt_to_layer_0 3 ENTER                                                          &mkp MB1
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -197,10 +197,10 @@
 
         SYMBOLS {
             bindings = <
-&ascii EXCLAMATION  &ascii AT         &ascii HASH  &ascii DOLLAR        &ascii PERCENT                                    &ascii CARET     &ascii AMPERSAND  &ascii ASTRK   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
-&ascii TILDE        &ascii PIPE       &trans       &ascii LEFT_BRACE    &ascii RIGHT_BRACE    &trans        &ascii UNDER  &ascii PLUS      &ascii COLON      &trans         &ascii SINGLE_QUOTE   &ascii DOUBLE_QUOTES
-&ascii GRAVE        &ascii BACKSLASH  &trans       &ascii LEFT_BRACKET  &ascii RIGHT_BRACKET  &mkp MB2      &trans        &ascii KP_EQUAL  &ascii SEMICOLON  &kp LESS_THAN  &kp GREATER_THAN      &ascii QUESTION
-&trans              &trans            &trans       &trans               &trans                &trans        &trans        &trans                                                                  &kp EXPOSE
+&ascii EXCLAMATION  &ascii AT         &ascii HASH  &ascii DOLLAR        &ascii PERCENT                                    &ascii CARET     &ascii AMPERSAND  &ascii ASTRK         &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
+&ascii TILDE        &ascii PIPE       &trans       &ascii LEFT_BRACE    &ascii RIGHT_BRACE    &trans        &ascii UNDER  &ascii PLUS      &ascii COLON      &ascii SINGLE_QUOTE  &ascii DOUBLE_QUOTES  &trans
+&ascii GRAVE        &ascii BACKSLASH  &trans       &ascii LEFT_BRACKET  &ascii RIGHT_BRACKET  &mkp MB2      &trans        &ascii KP_EQUAL  &ascii SEMICOLON  &kp LESS_THAN        &kp GREATER_THAN      &ascii QUESTION
+&trans              &trans            &trans       &trans               &trans                &trans        &trans        &trans                                                                        &kp EXPOSE
             >;
         };
 
