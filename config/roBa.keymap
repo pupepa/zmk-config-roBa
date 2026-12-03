@@ -92,12 +92,12 @@
         };
 
         copy {
-            bindings = <&kp LC(C)>;
+            bindings = <&kp LG(C)>;
             key-positions = <24 23>;
         };
 
         paste {
-            bindings = <&kp LC(V)>;
+            bindings = <&kp LG(V)>;
             key-positions = <25 24>;
         };
     };
@@ -198,10 +198,10 @@
 
         NUM {
             bindings = <
-&ascii KP_NUMBER_1    &ascii KP_NUMBER_2    &ascii KP_NUMBER_3  &ascii KP_NUMBER_4  &ascii KP_NUMBER_5                        &ascii KP_NUMBER_6  &ascii KP_NUMBER_7  &ascii KP_NUMBER_8  &ascii KP_NUMBER_9  &ascii KP_NUMBER_0
-&trans                &trans                &trans              &kp LC(LG(SPACE))   &trans              &trans        &trans  &kp LEFT            &kp DOWN            &kp UP              &kp RIGHT           &trans
-&trans                &trans                &trans              &kp LG(LS(V))       &trans              &mkp MB2      &trans  &trans              &trans              &trans              &trans              &trans
-&kp LS(LG(NUMBER_4))  &kp LS(LG(NUMBER_5))  &trans              &trans              &trans              &trans        &trans  &trans                                                                          &trans
+&kp KP_NUMBER_1       &kp KP_NUMBER_2       &kp KP_NUMBER_3  &kp KP_NUMBER_4    &kp KP_NUMBER_5                        &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &ascii KP_NUMBER_0
+&trans                &trans                &trans           &kp LC(LG(SPACE))  &trans           &trans        &trans  &kp LEFT         &kp DOWN         &kp UP           &kp RIGHT        &trans
+&trans                &trans                &trans           &kp LG(LS(V))      &trans           &mkp MB2      &trans  &trans           &trans           &trans           &trans           &trans
+&kp LS(LG(NUMBER_4))  &kp LS(LG(NUMBER_5))  &trans           &trans             &trans           &trans        &trans  &trans                                                              &trans
             >;
         };
 
